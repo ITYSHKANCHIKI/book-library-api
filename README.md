@@ -26,7 +26,7 @@
 
 ```bash
 # 1. Клонировать репозиторий (если ещё не склонировал)
-git clone https://github.com/Stanispol/book-library-api.git
+git clone https://github.com/ITYSHKANCHIKI/book-library-api.git
 cd book-library-api
 
 # 2. Установить зависимости
